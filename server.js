@@ -10,7 +10,9 @@ app.use(cors());
 app.use(express.json());
 
 // Routes
-
+app.get('/', (req, res) => {
+    res.send('Welcome to the Personal API! Try accessing /api/profile, /api/skills, /api/experiences, /api/projects, or /api/education');
+});
 // GET - Profile information
 app.get('/api/profile', async (req, res) => {
     try {
